@@ -1,0 +1,1 @@
+Battleship placement screen doesn't work
